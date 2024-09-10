@@ -1,1 +1,1 @@
-Welcome to the Changelogs!
+Welcome to the superplaycounts.github.io wiki!
