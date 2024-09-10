@@ -1,1 +1,1 @@
-[Changelogs](https://github.com/livecountsedit/livecountsedit.github.io/wiki/Changelogs)
+[Changelogs]
