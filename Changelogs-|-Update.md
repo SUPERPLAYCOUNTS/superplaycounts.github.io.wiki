@@ -137,17 +137,138 @@ Please contact me with suggestions, for example: something to add or a bug to fi
 ---
 
 ## Update v1.9.0
+**v1.9.0**
+- Now the Privacy Policy is being updated every day!
+- Currently, ads in /youtube/?id, youtube/api/?id, /youtube/views/?id, /youtube/videos/?id are not displayed. In the future, when I fix the error with displaying ads, they will appear
+- The website is not available in all countries except Ukraine, USA, and the United Kingdom. Soon, the website will be accessible to everyone!
+- If you are looking at the view counter, the updated graphics will show "Views: 26,754,583,353".
+- I made some minor code improvements in the API, and now the API is working slightly faster.
+
+---
 ## Update v1.8.5
+**v1.8.5**
+- Slightly fixed the card where the description is written.
+- Corrected graphics and added zoom functionality.
+- Added a Change User button just in case so that you can quickly switch and change users.
+- Added teaser ads to some parts of the website.
+- The timers page has been completely redesigned.
+
+---
 ## Update v1.8
+**v1.8**
+- Cards are now more versatile.
+- The main menu of the website now includes other counters, but they are currently hidden.
+- There is a description for the fake subscriber counter.
+- For the fake subscriber count, when you enter the channel name, it will be displayed in the tab. For example, if you enter "test", it will appear as "test - Subscriber Count".
+- Fixed bugs when changing themes, when searching for a channel, the card did not change style as it should.
+- Now the counter for YouTube displays the number of videos.
+- Now you can leave reactions and comments on subscriber counters.
+- Now you can view YouTube API subscriber count using this link: https://superplaycounts.github.io/youtube/api/?id
+
+---
 ## Update v1.7.2
+**v1.7, Correction, new, documentation.**
+- Abbreviate Counts fake subscriber counter works correctly.
+- Fixed a bug in the fake subscriber counter where selecting an image file and then pressing "set value" would cause the image to disappear.
+- For the fake subscriber counter, the ability to change the text in SUBSCRIBERS or followers or other text has been added.
+- For the fake subscriber counter, it is now possible to change the icon to, for example, YouTube, Twitter, or completely remove the icon.
+- Fixed graphics, now the graphics will be cleared when there are too many data points about subscribers.
+- Now you can change the theme to dark on the website.
+- API documentation is ready, but there is only one caveat - all GET requests work correctly, but, for example, Twitter is still in development.
+
+---
 ## Update v1.6.5
+**v1.6, Modification, alteration, and deletion.**
+- April Fools update has been completely removed from the website.
+- The page with the [timer](https://superplaycounts.github.io/timer/) has been slightly improved, now the style is closer to the familiar website.
+- Fixed the issue with the 404 page, which was sometimes displaying without any styling.
+- Nav bar has been slightly fixed.
+- For developers, API documentation will be ready soon, despite the fact that the YouTube, Twitter, and TikTok counters are not working correctly, but this will be fixed. I will provide complete information in the near future.
+- Added the ability to hide the graphics.
+- Added the ability for the fake subscriber counter to change the hotkey for hiding settings.
+
+---
 ## April Fools Update v1.5.8.6
+**Happy April Fools Day! This is ONLY meant to be an April Fools update and should NOT be taken seriously.**
+- New counters have been added: TikTok, Twitter, Reddit, Roblox, Instagram, Likee, and Spotify.
+- For the YouTube subscribers counter, a game has been added.
+- When clicking on the April Fools Update v1.5.8.6 button located in the Update section, a funny sound is played.
+- In the fake subscriber counter, a message from the police appears.
+
+---
 ## Update v1.5.3
+**v1.5 Updates and corrections.**
+- On the [main website](https://superplaycounts.github.io/), the cards now look more beautiful.
+- The website style is more responsive on mobile devices now.
+- When comments are loading, they no longer touch the edges of the screen.
+- For [fake subscriber counters](https://superplaycounts.github.io/fake/), a rate for subscribers per second, per minute, and per hour has been added.
+- Fixed a strange bug with the odometer.
+- A subscribers graph has been added for YouTube subscriber counters.
+- A [documentation page for Api](https://superplaycounts.github.io/api/docs.html) has been created, but the documentation is not yet ready.
+
+---
 ## Update v1.4.6
+**v1.4.6, Correction, modification.**
+- Now in the [Fake Subscriber Count](https://superplaycounts.github.io/fake/), you can add an image and banner using a url.
+- The banner regarding the use of cookies has been corrected.
+- All colors under the body tag will be in white color. This is to easily add a future website theme change to a dark mode.
+- I fixed the loading animation. When you requested a search, the loading animation was not centered, but was located on the left side during the loading process.
+- Now the website font is displayed properly for different languages.
+- For [YouTube, the subscriber counter](https://superplaycounts.github.io/youtube/search.html) now displays the channel view count under the card!
+- A new section has been added to the [website homepage](https://superplaycounts.github.io/) which is Twitter. Currently, there is no counter for Twitter yet.
+- Of course, a [privacy policy](https://superplaycounts.github.io/privacy-policy.html) is essential. Now the website has one located at the bottom of the page.
+
+---
 ## Update v1.4
+**v1.4, change, correction**
+- Youtube subscriber counter is stable
+- Now when you hover over the avatar, the radius of the avatar will be 40%
+- Now when you hover over the banner, the blur will be 0px
+- For YouTube subscriber counter, api subscriber count was added under the card
+
+---
 ## Update v1.3.4
+**v1.3, Corrections, bug fixes, Interesting**
+- Now website → Web application, you can download app on phone and on pc
+- Now the [YouTube counter](https://superplaycounts.github.io/youtube/search.html) is working right
+- Logos are displayed on the main page of the site, which means that if the YouTube logo is present, then on the site you can watch the subscriber counter or something else in real time!
+- Now at the moment the YOUTUBE subscriber counter is in pre-release!
+- Added channel search so you can easily find channels for your convenience :)
+- When adding a search, I ran into big problems, but they are fixed!
+- For Fake, the subscriber counter is written at the bottom Note
+- Now in the fake counter of subscribers. you can hide settings, on PC it's very easy with the 'q' key.
+
+To hide settings on a mobile device, just go to the menu, these are three bars. click and swipe a little and you will see a button to hide settings.
+
+---
 ## Update v1.2.6
+**v1.2.6, Site changes, bugs, and so on.**
+- You can support me through ko-fi, on the [home page](https://superplaycounts.github.io/)
+- YouTube subscriber counter sent for recycling
+- Function abbreviate counts Removed
+- Fixed bug in YouTube subscriber counter Channel banner, channel avatar and channel name
+- Counter animation is now normal
+- added [countdown to summer](https://superplaycounts.github.io/timer/summer-timer)
+
+Happy New Year 2023!
+
+---
 ## Update v1.2
+**v1.2, Changes that have occurred on the site**
+- As you have already noticed. now the site is not beta but release.
+- The secret menu no longer exists
+- An alternative timer was made for the tab.
+- You can now track the [YouTube subscriber counter.](https://superplaycounts.github.io/youtube/) "Note: This counter is crooked, we'll fix it in the future."
+- for [fake subscriber counter](https://superplaycounts.github.io/fake/index.html) added ability to Abbreviate counts
+
+---
 ## Update v1.1 Beta
+**v1.1 beta, there were some changes on the site**
+- The site font has been changed, Bebas Neue.
+- Fixed site adaptation for mobile devices!
+- don't click this, doesn't exist anymore.
+- You can access Twitter just by tapping "Twitter" at the top or from your phone, just go to the menu and scroll down and will be Twitter
+
+---
 
 # This list will be updated with older versions soon!
