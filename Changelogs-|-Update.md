@@ -136,4 +136,18 @@ Please contact me with suggestions, for example: something to add or a bug to fi
 
 ---
 
+## Update v1.9.0
+## Update v1.8.5
+## Update v1.8
+## Update v1.7.2
+## Update v1.6.5
+## April Fools Update v1.5.8.6
+## Update v1.5.3
+## Update v1.4.6
+## Update v1.4
+## Update v1.3.4
+## Update v1.2.6
+## Update v1.2
+## Update v1.1 Beta
+
 # This list will be updated with older versions soon!
