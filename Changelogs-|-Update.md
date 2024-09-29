@@ -271,4 +271,60 @@ Happy New Year 2023!
 
 ---
 
-# This list will be updated with older versions soon!
+## Update v1.0.5 latest Test
+- made a Secret Menu.
+- Now there is a Timer
+- and you can already modify the subscriber counter.
+
+---
+
+## Update v1.0.0 Test!
+- I made a more familiar website.
+- Just Coming Soon!
+- There was a button that said "Don't click this."
+- It already had adaptation for mobile devices.
+
+## Update v0.5.0 Broken
+- I deleted everything that was on the website and only left "Cannot GET /" to start everything over.
+
+---
+
+## Update v0.3.5 Test
+- The website has changed a bit now.
+- In (Секретное меню!) and (Обратные отчеты), there is no option to open.
+
+---
+
+## Update v0.2.2 Test
+- A text was added (Какой обратный отчет ты хотел видеть? напиши сюда ↓).
+- In (Секретное меню!), (Голосование) was added; it was added just for fun, for my own purposes.
+
+---
+
+## Update v0.1.5 Test
+- For the first time, I'm trying JavaScript; I made a theme switch to black.
+- In (Секретное меню!), I also added a Dislike Counter (Top 10 new videos) and a Comment Counter (Top 10 new videos) for my YouTube channel.
+- I added (Shoutont wall Stream (all people)), which was when I streamed on my YouTube channel Shoutont wall so that people could watch on the website.
+- I created (Обратные отчеты) and there was a timer (Timer until Super Play's Birthday). (There’s time left until the New Year.)
+- In (Обратные отчеты), I took Embed discussion chat.
+
+---
+
+## Update v0.1 Test
+- "In the '[Секретное меню!](https://web.archive.org/web/20211111194438/https://superplaycounts.github.io/menu/)', counters from my YouTube channel were added, including 'Счётчик просмотров (Топ 10 новые видео)' and 'Счётчик Лайков (Топ 10 новые видео)'.
+- Additionally, there was a feature labeled '[Что-то новенькое!](https://web.archive.org/web/20211111194438/https://superplaycounts.github.io/secret-qrcode/)'. Upon clicking, it redirected to a QR code
+
+---
+
+## Update v0.0.6 Test
+- I started learning CSS little by little, and now my website has at least some changes.
+- Now the website says 'Счётчики' and on the left, there's a caption 'Скоро'.
+- Out of curiosity, I created a 'menu' page. It says 'SUPER PLAY [MUSIC]' and 'Subscriber Counter', and the counter only shows my channel's subscribers. The was taken from https://livecounts.io/ Embed.
+
+---
+
+## v0.0.3 First version of the site - [15 OCT. 2021](https://web.archive.org/web/20211015190340/https://superplaycounts.github.io/)
+**The site is empty**
+- First line written `SUPERPLAYCOUNTS`
+- The second line of the page says `С помощью этого сайта вы можете увидеть различные счетчики, подписчиков, просмотров и так далее.`
+- Added an image of the site logo
