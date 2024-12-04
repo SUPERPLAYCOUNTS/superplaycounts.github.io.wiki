@@ -2,6 +2,17 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
+## Update v2.5.5
+
+**v2.5.5**
+- You can now compare YouTube channels by going to Compare (beta) or by visiting https://superplaycounts.github.io/compare/ and selecting the platform (currently only YouTube is available). You can then compare different channels
+- Prior to update 2.5.5, numerous bugs related to the Compare (beta) feature were fixed.
+- All styles on the site have been recoded.
+- All JavaScript files on the site have been recoded.
+- A few minor errors were fixed in the fake subscriber counter.
+
+---
+
 ## Update v2.5.0
 
 **v2.5.0** includes the following changes:
