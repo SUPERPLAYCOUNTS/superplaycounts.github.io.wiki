@@ -2,6 +2,19 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
+
+## Update v2.6.1 (31.01.2025)
+
+*v2.6.1*
+- The "Timer" tab has been renamed to "Countdown".
+- New feature, if you try to go to https://superplaycounts.github.io/timer/ you will be redirected to https://superplaycounts.github.io/countdown/
+- If you've ever dreamed of sharing a link to your own timer after creating it, now it's possible. [Click on the text to try it](http://localhost:54179/countdown/create/)
+- In the YouTube Live Subscriber Count API, I removed the exact subscriber count because https://studio.nia-statistics.com/ is having issues. The exact subscriber count will be restored as soon as https://studio.nia-statistics.com/ is working again
+- I've slightly increased the limit in Fake Subscriber Count. Now you can specify the number of subscribers from -1,000,000,000,000,000 to 1,000,000,000,000,000, and in Subs gain rate (optional) you can specify -1,000,000,000,000 to 1,000,000,000,000. I warn you right away, if you specify more, it's likely to freeze computer or phone (don't check!)
+- Fixed all the share buttons, for example, the view counter. When you clicked share on Reddit, either the text was displayed incorrectly or the button simply didn't work
+
+---
+
 ## Update v2.5.5
 
 **v2.5.5**
