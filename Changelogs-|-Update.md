@@ -2,6 +2,24 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
+## Update v2.7 (09.07.2025)
+*v2.7.0: Fixed bugs in the TikTok counter, improved YouTube search, and updated the main page*
+- On the main page of the site, in the Global clicker card, instead of Global clicker v8 stats, you will see Soon, as Global clicker v8 is currently unavailable.
+- In Tiktok Followers count Corrected the text, where the counter is shown under it there was the text Сlicks now you will see Followers.
+- In Tiktok Subscriber Counter, I fixed the buttons to share the counter, now the text is written correctly when you share the counter.
+- I've fixed a bug in the TikTok Subscriber Counter. The intended logic was that if the site fails to get new data from the API, it should keep displaying the last known data point. However, I foolishly wrote the function to show 'Error' or 'N/A' in the text and counter fields whenever an error occurred.
+- In the TikTok Followers Counter, I corrected the display of the line in the graph.
+- I've made some fixes and improvements to the channel search in the YouTube Live Subscriber Compare Count. The problem was that, in some cases, the search wouldn't work.
+
+---
+
+## Update v2.6.4 (24.05.2025)
+*v2.6.4*
+- On the website, the Privacy Policy was mistakenly labeled as "Primary Policy" for a long time. This error has now been corrected.
+- A new counter is being tested — a world population counter. However, it will not be added to the website yet, as the counter is currently very unstable.
+- Tiktok Follower Counter Launched on the website as a beta. If it runs smoothly and without issues, it will officially go live on the site
+
+---
 
 ## Update v2.6.1 (31.01.2025)
 
