@@ -2,6 +2,17 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
+## Update v2.7.7 (09.08.2025)
+*v2.7.7*
+- I updated Fake Subscriber Counts, now you can save or load your settings via json, don't worry, your settings are now automatically saved, or you can also reset settings.
+- Now you can see that I updated the dropdown list.
+- Starting from August 8 to 9, 2025, the Privacy Policy will no longer be updated except in extreme cases.
+- Tiktok Live Followers Count is now in Pre-Release. Wait for the full release.
+- For the Tiktok Live Followers Count, there is a search function, but I warn you that in some cases it may take a long time to search or may even stop working altogether.
+- For Tiktok Live Followers Count, added a counter for Following, Videos, and Likes.
+- For Tiktok Live Followers Count, added a description and an embed, and for the counters of Following, Videos, and Likes, you can view the counter separately, for example, [https://superplaycounts.github.io/tiktok/videos/?khaby.lame](https://superplaycounts.github.io/tiktok/videos/?khaby.lame)
+---
+
 ## Update v2.7 (09.07.2025)
 *v2.7.0: Fixed bugs in the TikTok counter, improved YouTube search, and updated the main page*
 - On the main page of the site, in the Global clicker card, instead of Global clicker v8 stats, you will see Soon, as Global clicker v8 is currently unavailable.
