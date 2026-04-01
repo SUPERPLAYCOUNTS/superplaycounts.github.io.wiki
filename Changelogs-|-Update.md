@@ -2,6 +2,18 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
+## April Fools Update v2.9.8.2 (01.04.2026)
+**Happy April Fools Day! This is ONLY meant to be an April Fools update and should NOT be taken seriously.**
+- Added a new counter: "World's Biggest Counter". It combines large values from multiple counters and is available at [/world/](https://superplaycounts.github.io/world/)
+- Updated the main page "World" card: now it opens the new counter instead of showing "Not working".
+- Added random voice comments when hovering over counters, including fun April Fools phrases.
+- Added auto-random modes: Mute, Cat Mode, and Dance Mode
+- Added Cat Mode directly inside odometer digits: numbers are replaced with cat emoji combinations.
+- Added fake predictions when interacting with counters, including the +500 subscribers pizza prediction.
+- Added YouTube fake news event with rocket animation: "Your subscribers are leaving for Mars right now!"
+- Performance fixes: reduced Cat Mode lag/freezing on pages with dynamic counters.
+---
+
 ## Update 2.8.8 (06.12.2025)
 *v2.8.8*
 - For the counter SUPERPLAYCOUNTS API - Requests Count, images are now loaded through the API.
