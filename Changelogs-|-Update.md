@@ -2,6 +2,18 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
+## Update 2.8.8 (06.12.2025)
+*v2.8.8*
+- For the counter SUPERPLAYCOUNTS API - Requests Count, images are now loaded through the API.
+- Updated API documentation and changed documentation style.
+- Now the website has an EXPERIMENTS section where I will publish my test tasks, small projects, and experiments. Important: the content in this section may not relate to the SUPERPLAYCOUNTS theme.
+- The logic and style of search in EXPERIMENTS have been slightly changed.
+- In EXPERIMENTS, a password generator has been added.
+- When you tap the three-line (hamburger) icon, you'll see the new design.
+- Made a new feature so now you don't have to constantly enter the channel name, now you just enter the channel and there will be a Pin button, and you can pin channels. For now, this is in testing, but I hope everyone will like this feature.
+- I fixed the error that prevented you from uploading a JSON file in Fake Subscriber Count, now you can upload it without any problems.
+---
+
 ## Update 2.8 (25.08.2025)
 *v2.8.0*
 - I corrected a small mistake in the Countdown: in the 'New Year' tab, one letter was wrong — it was 'И' instead of 'N'
