@@ -2,7 +2,7 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
-# Update 2.8 (25.08.2025)
+## Update 2.8 (25.08.2025)
 *v2.8.0*
 - I corrected a small mistake in the Countdown: in the 'New Year' tab, one letter was wrong — it was 'И' instead of 'N'
 - Now the countdown to Summer 2026 has started: [https://superplaycounts.github.io/countdown/Summer.html](https://superplaycounts.github.io/countdown/Summer.html)
