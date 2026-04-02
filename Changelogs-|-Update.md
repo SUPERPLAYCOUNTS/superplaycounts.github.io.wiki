@@ -2,6 +2,18 @@
 
 If you do not see the latest update on the site, you may need to clear the cache for **[superplaycounts.github.io](https://superplaycounts.github.io)**.
 
+
+## Update v3.0.5 (02.04.2026)
+*v3.0.5*
+- April Fools update has been completely removed from the website.
+- On the site, TikTok Live Followers Count is now released!
+- The icon on the main site, displaying TikTok, means that the counter is fully functional
+- Added AlesClicker Clicks Count, now you can track the click counter live
+- Fixed minor unfinished issues and bugs, also related to the API
+- Updated countdowns
+- Updated the 404 page and the offline page when you have no internet connection
+---
+
 ## April Fools Update v2.9.8.2 (01.04.2026)
 **Happy April Fools Day! This is ONLY meant to be an April Fools update and should NOT be taken seriously.**
 - Added a new counter: "World's Biggest Counter". It combines large values from multiple counters and is available at [/world/](https://superplaycounts.github.io/world/)
